@@ -1,0 +1,315 @@
+*{
+    padding: 0%;
+    margin:0%;
+    box-sizing: border-box;
+}
+
+body{
+    background:#727D73 ;
+}
+
+#heading{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    
+    padding-top: 10%;
+}
+#heading-child{
+    display: flex;
+    background-color: #ebd3dabc;
+}
+#heading h1{
+    color: #850E35;
+    
+    font-family: "Playwrite AU QLD", cursive;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 40px;
+    animation-name: heading;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes heading{
+    from{
+        color:transparent;
+
+    }
+
+    top{
+        color: #850E35;
+    }
+}
+
+#heading h2{
+    background-color:#850e3691 ;
+    font-family: "Playwrite AU QLD", cursive;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color:#FFF5E4;
+    font-size: 20px;
+    
+}
+
+#home_slider{
+
+    position: absolute;
+    width: 0px;
+    border-radius: 10px;
+    height: 35px;
+    background-color:#850e3691;
+    
+}
+
+#home_parent:hover #home_slider{
+    animation-name: h_slider;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+}
+
+
+@keyframes h_slider{
+    0%{
+        width: 35px;
+       
+    }
+
+    100%{
+        width: 60px;
+    }
+}
+
+#moment_slider{
+    position: absolute;
+    width:0px;
+    border-radius: 10px;
+    height:35px;
+    background-color: #850e3691;
+
+}
+
+#moment_parent:hover #moment_slider{
+    animation-name: m_slider;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+}
+
+@keyframes m_slider{
+    0%{
+        width: 35px;
+       
+    }
+
+    100%{
+        width: 100px;
+    }
+}
+
+#about_slider{
+    position: absolute;
+    width:0px;
+    border-radius: 10px;
+    height:35px;
+    background-color: #850e3691;
+
+}
+
+#about_parent:hover #about_slider{
+    animation-name: a_slider;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+}
+
+@keyframes a_slider{
+    0%{
+        width: 35px;
+       
+    }
+
+    100%{
+        width: 100px;
+    }
+}
+
+#services_slider{
+    position: absolute;
+    width:0px;
+    border-radius: 10px;
+    height:35px;
+    background-color: #850e3691;
+
+}
+
+#services:hover #services_slider{
+    animation-name: s_slider;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+}
+
+@keyframes s_slider{
+    0%{
+        width: 35px;
+       
+    }
+
+    100%{
+        width: 90px;
+    }
+}
+
+#pages{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    padding-left: 1050px;
+    
+}
+
+a{
+    
+    color: #D0DDD0;
+    font-weight: 500;
+    font-size: 25px;
+    text-decoration: none;
+    
+}
+
+
+@keyframes change {
+    from {
+       
+        color: #FFF5E4 ;
+    }
+
+    to{
+        background-color: #FFF5E4;
+        color: #850E35;
+    }
+}
+
+#first{
+    background: url("bg1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    width: 100%;
+    height: 700px;
+}
+
+#second{
+    background: url("pexels-vlada-karpovich-4050300.jpg");
+    
+    width: 100%;
+    background-size: cover;
+    height:600px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+#second-child1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#second-child1 h1{
+    
+    font-size: 40px;
+    font-weight: 100;
+    color:#fdfcfd;
+    animation: text-slider;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: 2;  
+}
+
+@keyframes text-slider {
+    0%{
+        transform: translate(40px,0px);
+    }
+
+    25%{
+        transform: translate(80px,0px);
+    }
+
+   
+}
+
+#second-child1 h2{
+    padding-left: 10px;
+    font-size: 35px;
+    background-color: #fdfcfda0;
+    color:#b62e4b;
+
+    
+}
+
+#third{
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#third-child1{
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    flex-direction: column;
+    background-color: #1c1c1c4d;
+    width:90%;
+    height:700px;
+}
+
+#third-child1 h1{
+    font-weight: 400;
+    color:#FFF5E4;
+
+}
+
+#para{
+    padding-top: 10px;
+    width:98%;
+    text-align: center;
+    color:#FFF5E4;
+    font-size: 22px;
+}
+
+#fourth-child1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#fourth-child1 h1,h2{
+    padding-top: 5px;
+    font-weight: 400;
+    color:#FFF5E4;
+}
+#grid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#parent{
+    display: grid;
+    padding: 20px;
+    background-color: #fff5e468;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 10px;
+
+}
+.child{
+    height: 300px;
+    width: 300px;
+    background-color: #FFF5E4;
+    
+}
+
